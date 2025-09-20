@@ -1,4 +1,4 @@
----
+
 # 🧙 The Story of Resources in MCP
 
 Imagine your AI agent is like a curious researcher 📚.
